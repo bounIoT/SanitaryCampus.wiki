@@ -5,7 +5,9 @@ Describe your project here ...
 
 # Team Members
 
-Introduce yourself shortly... 
+Nilsu Pamuk
+Anıl Yıldırım
+Berkay Taçyıldız 
 
 # Repository Structure 
 ### Please put the codes under the following folders. 
