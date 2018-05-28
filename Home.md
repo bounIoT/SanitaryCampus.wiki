@@ -4,13 +4,13 @@
 Lack of toilet paper in toilets, causes an unsanitary environment, we want to track it before the toilet paper level drops below threshold.
 
 
-# Team Members
+## Team Members
 
 * Nilsu Pamuk
 * Anıl Yıldırım
 * Berkay Taçyıldız 
 
-# Repository Structure 
+## Technical Details
 
 ### Hardware setup
  We used an Arduino Uno, a breadboard, a HC-SR04 ultrasonic sensor and an ESP8266 wifi module
