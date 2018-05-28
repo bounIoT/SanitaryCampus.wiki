@@ -1,7 +1,8 @@
 
-# Description of the project
+# Smart WC, Sanitary Campus
 
-Describe your project here ...
+Lack of toilet paper in toilets, causes an unsanitary environment, we want to track it before the toilet paper level drops below threshold.
+
 
 # Team Members
 
@@ -18,18 +19,17 @@ Connections:
 * TXD of wifi module to TXD of Arduino-uno
 * VCC and CH_PD of wifi module to 3V3 of Arduino-uno
 * GPIO0 and GND of wifi module to GND of Arduino-uno
-
-
 * VCC of ultrasonic sensor to 5V of Arduino-uno
 * Trig of ultrasonic sensor to digital 9 of Arduino-uno
 * Echo of ultrasonic sensor to digital 8 of Arduino-uno
 * GND of ultrasonic sensor to GNd of Arduino-uno
 
 ### Flow of data 
-Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
+* Ultrasonic sensor sends data to Arduino-Uno. 
+* Arduino sends the data to ESP8266 module for it to transfer the data to cloud(Heroku).
+* This cloud provides GUI to the end user and also sends an e-mail if the toilet paper level is below threshold.
 
 ### Development Environment
-In this part, describe your development environment. Mainly,
-* Development Operating System such as ubuntu 16.04.1
-* Development tools(nodeJs, react, node-RED etc., mongoDB) with exact version such as node-RED v0.17
-* System Configurations for each file existing in Repository
+* Development Operating System : OS X 
+* Development tools:  Node.js, Heroku, Arduino IDE, WebStorm
+
