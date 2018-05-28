@@ -14,7 +14,7 @@ Lack of toilet paper in toilets, causes an unsanitary environment, we want to tr
 
 ### Hardware setup
  We used an Arduino Uno, a breadboard, a HC-SR04 ultrasonic sensor and an ESP8266 wifi module
-####Connections of the devices are:
+#### Connections of the devices are:
 * RXD of wifi module to RXD of Arduino-uno
 * TXD of wifi module to TXD of Arduino-uno
 * VCC and CH_PD of wifi module to 3V3 of Arduino-uno
