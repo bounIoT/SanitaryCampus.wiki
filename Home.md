@@ -10,20 +10,19 @@ Describe your project here ...
 * Berkay Taçyıldız 
 
 # Repository Structure 
-### Please put the codes under the following folders. 
-* Node: Code for embedded processing and connectivity
-* Cloud: Code for cloud
-* UI: Code for user interface(s)
-* Figures
-   * Screenshot(s) of UI 
-   * Hardware Images used in project
-   * Any necessary figure that makes your project clear
-* Others: Please specify
-
-## Please write all necessary comments on your codes. If you have used an open source code, please give the link only with special thanks to the code owner.
 
 ### Hardware setup
-Components and boards that you use. Specify board-component connections by writing pin-to-pin connections. Experienced students may prefer drawing schematics.
+ We used an Arduino Uno, a breadboard, a HC-SR04 ultrasonic sensor and an ESP8266 wifi module
+Connections:
+RXD of wifi module to RXD of Arduino-uno
+TXD of wifi module to TXD of Arduino-uno
+VCC and CH_PD of wifi module to 3V3 of Arduino-uno
+GPIO0 and GND of wifi module to GND of Arduino-uno
+
+VCC of ultrasounic sensor to 5V of Arduino-uno
+Trig of ultrasounic sensor to digital 9 of Arduino-uno
+Echo of ultrasounic sensor to digital 8 of Arduino-uno
+GND of ultrasounic sensor to GNd of Arduino-uno
 
 ### Flow of data 
 Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
